@@ -98,7 +98,7 @@ public class Main {
         int outputArray5 = 0;
         for (int month : inputArray5) {
             if (month > 0) {
-                outputArray5++;
+                 outputArray5++;
             }
         }
         System.out.println(Arrays.toString(inputArray5));
